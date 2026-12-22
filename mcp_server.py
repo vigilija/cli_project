@@ -49,7 +49,7 @@ def fetch_doc(doc_id: str) -> str:
 
  
 @mcp.prompt(
-    name="rewrite_doc",
+    name="formant",
     description="Rewrite the contents of the document in markdown format.",
 )
 
